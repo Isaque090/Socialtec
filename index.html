@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Social</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+
+    }
+
+   .navbar-custom-bg {
+      background-color: #477e50 !important;
+    }
+
+    .logo {
+      width: 28px;
+      height: 28px;
+      border: 2px solid #86b28d;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+    /* --- ESTILOS DA NAVBAR --- */
+
+   /* Fonte SOCIALTEC */
+    .luckiest {
+      font-family: 'Luckiest Guy', cursive;
+      letter-spacing: 2px;
+    }
+
+    /* NAVBAR */
+    .navbar-custom-bg {
+      background-color: #477e50;
+      padding: 0.6rem 1rem;
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      color: #FFFDF7 !important;
+      font-size: 1.7rem;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+    }
+    .navbar-brand:hover {
+      transform: scale(1.03);
+    }
+
+    /* LOGO */
+    .navbar-logo {
+      height: 48px;
+      width: auto;
+      margin-right: 14px;
+      transition: all 0.3s ease;
+    }
+    .navbar-brand:hover .navbar-logo {
+      transform: translateY(-2px);
+      filter: drop-shadow(0 0 6px rgba(0, 200, 0, 0.5));
+    }
+
+    .nav-link {
+      color: #FFFDF7 !important;
+      font-weight: 500;
+      position: relative;
+      font-size: 1rem;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 15%;
+      bottom: 0;
+      width: 70%;
+      height: 3px;
+      background: #FFFDF7;
+      border-radius: 10px;
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      opacity: 1; }
+
+    .sublinhado {
+    text-decoration: underline;
+  }
+
+/* Efeito hover no Brand */
+.navbar-brand:hover {
+    color: #FFFDF7;
+}
+
+/* Estilo do elemento de 'logo' dentro do Brand */
+.logo {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #86b28d;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Alinhamento geral dos itens (links) da Navbar */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    
+ 
+}
+
+/* Cor e alinhamento dos textos dos links da Navbar */
+.nav-link {
+    color: #FFFDF7 !important;
+    display: flex;
+    align-items: center;
+    padding: 0px 0px; 
+
+     
+}
+
+/* Ajuste de margem para os itens no modo desktop/mobile */
+.alinhar {
+    margin-top: 0px !important;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* Linha debaixo da palavra 'CIDADE' (ativa) */
+.linha {
+    position: absolute;
+    bottom: -5px;
+    left: 15%;
+    width: 70%;
+    height: 5px;
+    background-color: #FFFDF7;
+    border: none;
+    border-radius: 10px;
+    opacity: 1; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Linha debaixo das palavras 'INÍCIO' e 'MAPA' (invisível inicialmente) */
+.linha1 {
+    position: absolute;
+    bottom: -5px;
+    left: 15%;
+    width: 70%;
+    height: 5px;
+    background-color: #FFFDF7;
+    border: none;
+    border-radius: 10px;
+    opacity: 0; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Efeito: Ao passar o mouse, a linha INÍCIO/MAPA aparece */
+.nav-item:hover .linha1 {
+    opacity: 1;
+    transition: 0.3s ease;
+}
+
+
+/* Efeito: Ao passar o mouse, a linha CIDADE fica transparente */
+.nav-item:hover .linha {
+    opacity: 0.2;
+    transition: 0.3s ease;
+}
+
+/* Responsividade: Estilos para telas menores que 991px (mobile) */
+@media (max-width: 991px) {
+    /* Alinha os textos da navbar à esquerda no modo hambúrguer */
+    .navbar-nav {
+        align-items: flex-start;
+    }
+
+    /* Dá espaçamento vertical aos links no modo hambúrguer */
+    .nav-link {
+        text-align: flex-start;
+        padding: 12px 0;
+    }
+
+    /* Deixa o item "Cidade" mais à esquerda no modo mobile */
+    .tela-menor {
+        align-items: flex-start;
+        margin-left: 5px;
+    }
+}
+    /* Responsivo */
+
+    .principal-area {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 130px 15px 20px;
+      text-align: center;
+    }
+    .principal-area h2 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: #222;
+    }
+    .principal-area .sub {
+      font-size: 1.35rem;
+      color: #444;
+      margin-bottom: 10px;
+    }
+    .principal-area .slogan {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #111;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 767px) {
+      .principal-area { padding-top: 110px; }
+      .principal-area h2 { font-size: 2rem; }
+      .principal-area .sub, .principal-area .slogan { font-size: 1.1rem; }
+    }
+    /* Carrossel */
+    .carousel-item img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 2px solid #388e3c;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    @media (max-width: 1100px) { .carousel-item img { height: 250px; } }
+    @media (max-width: 767px) { .carousel-item img { height: 160px; } }
+    .carousel-indicators [data-bs-target] { background-color: #388e3c; }
+    /* Cards */
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 30px 0 20px;
+      text-align: center;
+      color: #222;
+    }
+    .card {
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+      background: #d3d3d3;
+    }
+    .card-header {
+      background-color: #388e3c;
+      color: #fff;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 8px 8px 0 0;
+      font-size: 1.25rem;
+    }
+    .card-text { font-size: 1.15rem; }
+    /* Objetivo */
+    .objective-section {
+      background: #f8f9fa;
+      padding: 35px 0 15px;
+      text-align: center;
+    }
+    .objective-section h4 {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 15px;
+    }
+    .objective-card {
+      max-width: 980px;
+      margin: 0 auto 30px auto;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      background: #fff;
+    }
+    .objective-card .card-header {
+      background-color: #388e3c;
+      color: #fff;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 12px 12px 0 0;
+      font-size: 1.3rem;
+    }
+    .objective-card .card-body {
+      background: #d3d3d3;
+      border-radius: 0 0 12px 12px;
+      font-size: 1.13rem;
+      color: #222;
+    }
+    .objective-img-wrapper {
+      max-width: 1000px;
+      margin: 0 auto 18px auto;
+    }
+    .objective-img.quadrada {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 2px solid #388e3c;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    /* Rodapé */
+    footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #477e50;
+      color: #FFFDF7;
+      padding: 20px;
+      text-align: center;
+      gap: 5px;
+      font-size: 1em;
+    }
+    @media (max-width: 992px) {
+      .nav-link.active::after {
+        width: 60px !important;
+        left: 50% !important;
+        bottom: 6px !important;
+        transform: translateX(-50%);
+        opacity: 1 !important;
+      }
+    }
+      /*esse 3 utimos sao fontes*/
+        .kavoon {
+            font-family: "Kavoon", serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .francois-one-regular {
+            font-family: "Francois One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .inter-uniquifier {
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+        }
+    </style>
+    <!--fontes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-custom-bg fixed-top">
+    <div class="container">
+      <a class="navbar-brand luckiest" href="#">
+        <img src="imagem/logo.png" alt="Logo SOCIALTEC" class="navbar-logo">
+        SOCIALTEC
+      </a>
+      <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" style="cursor: pointer;">INÍCIO</a></li>
+          <li class="nav-item"><a class="nav-link " href="cidades.html">CIDADE</a></li>
+          <li class="nav-item"><a class="nav-link" href="mapa.php">MAPA</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ÁREA PRINCIPAL -->
+  <div class="principal-area">
+    <h2>SEJA BEM-VINDO!</h2>
+    <div class="sub">Aqui você poderá acessar todas as ONGs da Baixada Santista.</div>
+    <div class="slogan">Devemos fazer o bem, sem olhar a quem!</div>
+
+    <!-- Carrossel -->
+    <div id="carouselPrincipal" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="imagem/imagem1.png" class="d-block w-100" alt="Ação social 1">
+        </div>
+        <div class="carousel-item">
+          <img src="imagem/carrosel1.jpg" class="d-block w-100" alt="Ação social 2">
+        </div>
+        <div class="carousel-item">
+          <img src="imagem/carrosel2.jpg" class="d-block w-100" alt="Ação social 3">
+        </div>
+        <div class="carousel-item">
+          <img src="imagem/carrosel3.jpg" class="d-block w-100" alt="Ação social 4">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SEÇÃO: Todos devem ter -->
+  <div class="container mt-4">
+    <div class="section-title">Todos devem ter:</div>
+    <div class="row g-3">
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Alimentação</div>
+          <img src="imagem/imagem_home1.png" class="card-img-top" alt="Alimentação" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter uma alimentação boa e nutritiva.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Moradia</div>
+          <img src="imagem/imagem_home2.png" class="card-img-top" alt="Moradia" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter um teto sobre sua cabeça.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Companhia</div>
+          <img src="imagem/imagem_home3.png" class="card-img-top" alt="Companhia" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter companhia.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Educação</div>
+          <img src="imagem/imagem_home4.png" class="card-img-top" alt="Educação" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter uma educação de qualidade e acessível.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Saúde</div>
+          <img src="imagem/imagem_home5.png" class="card-img-top" alt="Saúde" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter saúde e atendimento médico.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6 col-6 d-flex">
+        <div class="card w-100">
+          <div class="card-header">Esperança</div>
+          <img src="imagem/imagem_home6.png" class="card-img-top" alt="Esperança" style="object-fit:cover; height:180px;">
+          <div class="card-body">
+            <p class="card-text">Todo cidadão deve ter esperança de dias melhores.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEÇÃO OBJETIVO -->
+  <div class="objective-section">
+    <h4>É por isso que estamos aqui</h4>
+    <div class="objective-img-wrapper">
+      <img src="imagem/imagem_home9.png" alt="Pessoas recebendo doações" class="objective-img quadrada">
+    </div>
+    <div class="objective-card card">
+      <div class="card-header">Nosso objetivo</div>
+      <div class="card-body">
+        <p class="card-text">
+          Um site que ajuda pessoas necessitadas tem como objetivo conectar quem precisa de apoio com quem pode oferecer ajuda. Ele pode reunir doações de alimentos, roupas, produtos de higiene e até apoio financeiro, além de divulgar campanhas solidárias e projetos sociais. Essas plataformas também facilitam o voluntariado, permitindo que pessoas se cadastrem para contribuir com seu tempo ou serviços. Assim, o site atua como um ponto de solidariedade, promovendo empatia, inclusão e melhorando a vida de quem enfrenta dificuldades.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+       <span>📌 Sobre o Site: Este portal foi desenvolvido para organizar e facilitar o acesso das ONGS de Caridade
+            disponíveis.</span>
+        <span>✉ Contato: suporte@dsnoturno.com.br</span>
+        <span>&copy; 2025 - Projeto Escolar | Desenvolvido em Grupo</span>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

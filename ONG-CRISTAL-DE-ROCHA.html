@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Associação Casa da Criança de Santos</title>
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      background: #FFFDF7;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1 0 auto; 
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+     /* Fonte SOCIALTEC */
+    .luckiest {
+      font-family: 'Luckiest Guy', cursive;
+      letter-spacing: 2px;
+    }
+
+     /* NAVBAR */
+     .navbar-custom-bg {
+      background-color: #477e50 !important;
+    }
+
+    .logo {
+      width: 28px;
+      height: 28px;
+      border: 2px solid #86b28d;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+    /* --- ESTILOS DA NAVBAR --- */
+
+   /* Fonte SOCIALTEC */
+    .luckiest {
+      font-family: 'Luckiest Guy', cursive;
+      letter-spacing: 2px;
+    }
+
+    /* NAVBAR */
+    .navbar-custom-bg {
+      background-color: #477e50;
+      padding: 0.6rem 1rem;
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      color: #FFFDF7 !important;
+      font-size: 1.7rem;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+    }
+    .navbar-brand:hover {
+      transform: scale(1.03);
+    }
+
+    /* LOGO */
+    .navbar-logo {
+      height: 48px;
+      width: auto;
+      margin-right: 14px;
+      transition: all 0.3s ease;
+    }
+    .navbar-brand:hover .navbar-logo {
+      transform: translateY(-2px);
+      filter: drop-shadow(0 0 6px rgba(0, 200, 0, 0.5));
+    }
+
+    .nav-link {
+      color: #FFFDF7 !important;
+      font-weight: 500;
+      position: relative;
+      font-size: 1rem;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 15%;
+      bottom: 0;
+      width: 70%;
+      height: 3px;
+      background: #FFFDF7;
+      border-radius: 10px;
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      opacity: 1; }
+
+    .sublinhado {
+    text-decoration: underline;
+  }
+
+/* Efeito hover no Brand */
+.navbar-brand:hover {
+    color: #FFFDF7;
+}
+
+/* Estilo do elemento de 'logo' dentro do Brand */
+.logo {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #86b28d;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Alinhamento geral dos itens (links) da Navbar */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    
+ 
+}
+
+/* Cor e alinhamento dos textos dos links da Navbar */
+.nav-link {
+    color: #FFFDF7 !important;
+    display: flex;
+    align-items: center;
+    padding: 0px 0px; 
+
+     
+}
+
+/* Ajuste de margem para os itens no modo desktop/mobile */
+.alinhar {
+    margin-top: 0px !important;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* Linha debaixo da palavra 'CIDADE' (ativa) */
+.linha {
+    position: absolute;
+    bottom: -5px;
+    left: 15%;
+    width: 70%;
+    height: 5px;
+    background-color: #FFFDF7;
+    border: none;
+    border-radius: 10px;
+    opacity: 1; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Linha debaixo das palavras 'INÍCIO' e 'MAPA' (invisível inicialmente) */
+.linha1 {
+    position: absolute;
+    bottom: -5px;
+    left: 15%;
+    width: 70%;
+    height: 5px;
+    background-color: #FFFDF7;
+    border: none;
+    border-radius: 10px;
+    opacity: 0; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Efeito: Ao passar o mouse, a linha INÍCIO/MAPA aparece */
+.nav-item:hover .linha1 {
+    opacity: 1;
+    transition: 0.3s ease;
+}
+
+
+/* Efeito: Ao passar o mouse, a linha CIDADE fica transparente */
+.nav-item:hover .linha {
+    opacity: 0.2;
+    transition: 0.3s ease;
+}
+
+/* Responsividade: Estilos para telas menores que 991px (mobile) */
+@media (max-width: 991px) {
+    /* Alinha os textos da navbar à esquerda no modo hambúrguer */
+    .navbar-nav {
+        align-items: flex-start;
+    }
+
+    /* Dá espaçamento vertical aos links no modo hambúrguer */
+    .nav-link {
+        text-align: flex-start;
+        padding: 12px 0;
+    }
+
+    /* Deixa o item "Cidade" mais à esquerda no modo mobile */
+    .tela-menor {
+        align-items: flex-start;
+        margin-left: 5px;
+    }
+}
+    .sublinhado {
+    text-decoration: underline;
+  }
+
+ 
+    .main-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      margin-bottom: 20px;
+      flex-wrap: nowrap; /* não quebra linha */
+    }
+
+    .ong-img, .instituicao-img {
+      display: block;
+      border-radius: 12px;
+      border: 3px solid #388e3c;
+      object-fit: cover;
+      box-shadow: 0 2px 10px rgba(56,142,60,0.13);
+      background: #fff;
+    }
+
+    .ong-img {
+      width: 200%;
+      max-width: 200px;
+      min-width: 120px;
+      height:200px;
+    }
+
+    .instituicao-img {
+      width: 60%;
+      max-width: 550px;
+      min-width: 240px;
+       height:200px;
+    }
+
+    @media (max-width: 768px) {
+      .main-row {
+        gap: 12px;
+      }
+      .ong-img {
+        width: 28%;
+                height:150px;
+      }
+      .instituicao-img {
+        width: 68%;
+                height:150px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .ong-img {
+        width: 35%;
+          height:150px;
+      }
+      .instituicao-img {
+        width: 60%;
+        height:150px;
+      }
+    }
+
+    /* ======== RESTANTE DO ESTILO ======== */
+    .criancas {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #000000;
+      margin: 18px 0 10px 0;
+      text-align: center;
+      letter-spacing: 0.01em;
+      padding-top: 60px;
+    }
+    .info-card {
+      max-width: 900px;
+      margin: 0 auto 24px auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+      background: linear-gradient(135deg, #e6e6e6 60%, #d3d3d3 100%);
+      border: 1px solid rgba(56,142,60,0.08);
+    }
+    .info-card .card-header {
+      background-color: #388e3c;
+      color: #fff;
+      font-weight: 700;
+      text-align: center;
+      font-size: 1.15rem;
+      border: none;
+      padding: 15px 0;
+      letter-spacing: 0.01em;
+    }
+    .info-card .card-body {
+      padding: 20px 28px;
+      font-size: 1.08rem;
+      color: #222;
+    }
+    .info-card .card-text {
+      margin-bottom: 8px;
+    }
+    .info-card hr {
+      margin-top: 8px;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #477e50;
+      color: #FFFDF7;
+      padding: 20px;
+      text-align: center;
+      gap: 5px;
+    }
+
+    .social-links-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 48px;
+      padding: 22px 0 8px 0;
+      border-radius: 10px 10px 0 0;
+      margin-bottom: 0;
+      flex-wrap: wrap;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 1.13rem;
+      text-decoration: none;
+      color: #222;
+      transition: color 0.18s;
+    }
+    .social-link img {
+      height: 40px;
+      width: 40px;
+      object-fit: contain;
+      display: block;
+    }
+    .social-link:hover {
+      color: #388e3c;
+    }
+             /*esse 3 utimos sao fontes*/
+        .kavoon {
+            font-family: "Kavoon", serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .francois-one-regular {
+            font-family: "Francois One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .inter-uniquifier {
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: weight;
+            font-style: normal;
+        }
+    </style>
+    <!--fontes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar -->
+   <nav class="navbar navbar-expand-lg navbar-custom-bg fixed-top">
+    <div class="container">
+      <a class="navbar-brand luckiest" href="#">
+        <img src="imagem/logo.png" alt="Logo SOCIALTEC" class="navbar-logo">
+        SOCIALTEC
+      </a>
+      <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link " href="index.html">INÍCIO</a></li>
+          <li class="nav-item"><a class="nav-link active" style="cursor: pointer;">CIDADE</a></li>
+          <li class="nav-item"><a class="nav-link " href="mapa.php">MAPA</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="criancas">
+    ASSOCIAÇÃO DE AMPARO AOS ANIMAIS DE PRAIA GRANDE
+      <hr>
+    </header>
+
+    <!-- NOVO BLOCO DE IMAGENS -->
+    <div class="main-row">
+      <img src="imagem/logo-cristal-quadrado.png" alt="Logo da ONG" class="ong-img">
+      <img src="imagem/cristal.png" alt="Imagem da instituição" class="instituicao-img">
+    </div>
+
+    <section class="row">
+      <div class="col-12">
+        <div class="card info-card">
+          <div class="card-header">Informações da ONG</div>
+          <div class="card-body">
+            <div class="row">
+              <div class="col-12 col-sm-6">
+                <p class="card-text"><strong>Cidade:</strong>Praia Grande (São Paulo)</p>
+                <hr>
+                <p class="card-text"><strong>Disponibilidade:</strong> pode variar de acordo com a localização</p>
+                <hr>
+                <p class="card-text"><strong>Ajuda Prestada:</strong> apoio pedagógico, projetos de inclusão como o "Surf Inclusão", e também promove ações de sustentabilidade</p>
+                <hr>
+                <p class="card-text"><strong>Telefone:</strong>(13) 3448-2008</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <header class="criancas">
+      Descrição da instituição:
+    </header>
+    <div class="col-12">
+      <div class="card info-card">
+        <div class="card-body">
+          <p class="card-text mb-0">
+         É uma organização sem fins lucrativos que promove ações sociais, educativas e ambientais, inspirando transformação e solidariedade. Trabalhamos para fortalecer comunidades e construir um futuro mais justo e sustentável.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="social-links-row">
+      <a class="social-link instagram" href="#" title="Instagram">
+        <img src="imagem/instagram.png" alt="Instagram" />
+        <span>Instagram</span>
+      </a>
+      <a class="social-link website" href="#" title="Website">
+        <img src="imagem/website.jpg" alt="Website" />
+        <span>Website</span>
+      </a>
+      <a class="social-link facebook" href="#" title="Facebook">
+        <img src="imagem/image-removebg-preview (1).png" alt="Facebook" />
+        <span>Facebook</span>
+      </a>
+      <a class="social-link pix" href="#" title="Chave Pix">
+        <img src="imagem/pix.png" alt="Pix" />
+        <span>Chave pix</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="mt-5">
+    <span>📌 Sobre o Site: Este portal foi desenvolvido para organizar e facilitar o acesso das ONGS de Caridade disponíveis.</span>
+    <span>✉ Contato: suporte@dsnoturno.com.br</span>
+    <span>&copy; 2025 - Projeto Escolar | Desenvolvido em Grupo</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
